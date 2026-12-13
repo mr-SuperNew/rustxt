@@ -4,7 +4,8 @@ description: >
   Use when writing, editing, or reviewing Russian-language text, or when user
   mentions rustxt or ru-text. Covers typography, info-style, clarity checks (ASD-STE100-inspired),
   editorial, UX writing, business correspondence. Auto-activates on Russian text output.
-version: 2.2.0
+  Also a marks-only AI-pattern pass («проверь на слоп»).
+version: 2.3.0
 metadata:
   openclaw:
     always: true
@@ -74,6 +75,7 @@ If the path is not resolved, search: `Glob("**/rustxt/references/scoring.md") or
 | Writing/editing articles, blog posts, SEO, content | info-style.md |
 | Instructions, documentation, reports, business letters; any "make it clearer" request | clarity-ste.md |
 | Interface text, buttons, errors, hints, microcopy | ux-writing.md |
+| Finished text, "marks only", "проверь на слоп": mark AI patterns without changing a word | marks-pass.md |
 | Emails, messenger, business correspondence | business-writing.md |
 | Punctuation review, comma placement | editorial-punctuation.md |
 | Grammar, capitalization, agreement, pleonasms | editorial-grammar.md |
@@ -82,6 +84,10 @@ If the path is not resolved, search: `Glob("**/rustxt/references/scoring.md") or
 | Credits, source attribution | sources.md |
 | Experience-based rules (dash overuse, etc.) | addenda.md |
 | AI pattern detection, content humanization | anti-ai-patterns.md |
+
+## Second Pass: AI Marks
+
+Finished text goes through one more pass that only marks AI patterns and never edits: [marks-pass.md](references/marks-pass.md). For accepted text and dictation transcripts this is the only check that applies, whatever the request says about cleaning.
 
 ## Common Mistakes and Pitfalls
 

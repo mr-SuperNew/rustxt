@@ -106,7 +106,7 @@ Domain routing for this dimension:
 |---|---|
 | UI text, buttons, errors, microcopy | [ux-writing.md](ux-writing.md) |
 | Email, messenger, business | [business-writing.md](business-writing.md) |
-| General / article / documentation | info-style.md only |
+| General / article / documentation | [info-style.md](info-style.md) only |
 
 | Score | Criteria |
 |---|---|
